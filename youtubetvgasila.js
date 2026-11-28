@@ -299,7 +299,8 @@ function initPlayer() {
   'jbjwVfga6p0',
   'X-R-Qm3KGVc',
   'CkRleN4SViA',
-  'tesqDMyswvU'
+  'tesqDMyswvU',
+  'IbiHy_DjqTE'
   ];
 
   // Embaralha a lista
