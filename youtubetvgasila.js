@@ -300,7 +300,9 @@ function initPlayer() {
   'X-R-Qm3KGVc',
   'CkRleN4SViA',
   'tesqDMyswvU',
-  'IbiHy_DjqTE'
+  'IbiHy_DjqTE',
+  '-4qPP5cy9N8',
+  '3xeiw-gSMKc'
   ];
 
   // Embaralha a lista
