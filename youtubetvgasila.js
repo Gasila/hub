@@ -303,8 +303,9 @@ function initPlayer() {
   'IbiHy_DjqTE',
   '-4qPP5cy9N8',
   '3xeiw-gSMKc',
-  'VOQcyCwQj-A'
-  ];
+  'VOQcyCwQj-A',
+  'HwGJ3Uzd1Pw'
+  ;
 
   // Embaralha a lista
   function shuffleArray(array) {
