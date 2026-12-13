@@ -307,7 +307,8 @@ function initPlayer() {
   'HwGJ3Uzd1Pw',
   'BJwWwsxR_60',
   'PS1ITbv1Ny4',
-  'zmhicxVJUCw'
+  'zmhicxVJUCw',
+  'aQ5qlAKa0jM'
   ;
 
   // Embaralha a lista
