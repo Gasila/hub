@@ -310,7 +310,8 @@ function initPlayer() {
   'zmhicxVJUCw',
   'aQ5qlAKa0jM',
   '4OxvUXxjQyI',
-  'pXqgcAU_t1Q'
+  'pXqgcAU_t1Q',
+  'mnDkBMBAgL8'
   ;
 
   // Embaralha a lista
